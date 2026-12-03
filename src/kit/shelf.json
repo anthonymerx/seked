@@ -1,0 +1,29 @@
+{
+  "officina": "https://antonsoo.github.io/officina/",
+  "self": {
+    "name": "seked",
+    "label": "Seked",
+    "description": "Dissect a square frustum into nine pieces; keep the Moscow papyrus calculation separate from the modern proof. Read six Rhind slope exercises, compare face and corner sections, and inspect the printed sources.",
+    "url": "https://antonsoo.github.io/seked/"
+  },
+  "related": [
+    {
+      "name": "gonia",
+      "label": "Gonia",
+      "description": "Draw an Ionic scroll with twelve compass centres. Test why meeting the eye does not make a tangent, read Vitruvius’s Latin, and inspect the printed guide and surviving stone. Explore fourteen more architectural experiments.",
+      "url": "https://antonsoo.github.io/gonia/"
+    },
+    {
+      "name": "syngraphe",
+      "label": "Syngraphe",
+      "description": "Read a Greek storehouse programme through measured drawings and moving sightlines. Test inclusive dimensions, exceptional segments and chests with different opening faces beside whole printed pages.",
+      "url": "https://antonsoo.github.io/syngraphe/"
+    },
+    {
+      "name": "rajju",
+      "label": "Rajju",
+      "description": "Place Āpastamba’s four corner pegs with marked cords. Separate the grip from the stake, compare four procedures, and read Sanskrit beside original pages; explore circle and diagonal rules too.",
+      "url": "https://antonsoo.github.io/rajju/"
+    }
+  ]
+}

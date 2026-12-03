@@ -2,6 +2,8 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { defineConfig } from "vite";
+import { workshopKit } from "./src/kit/vite";
+import { kitConfig } from "./src/kit.config";
 
 const base = "/seked/";
 
@@ -43,6 +45,7 @@ export default defineConfig(async ({ command }) => {
     },
     define: { __SEKED_EDITION__: JSON.stringify(edition) },
     plugins: [
+      workshopKit(kitConfig),
       {
         name: "offline-workshop",
         apply: "build",

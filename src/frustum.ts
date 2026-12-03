@@ -1,3 +1,5 @@
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import "./style.css";
 import "./frustum-figure.css";
 import "./frustum.css";
@@ -33,6 +35,7 @@ import {
 } from "./frustum-export";
 import sources from "./frustum-sources.json";
 import { offlineStatus } from "./offline";
+import { mountKit } from "./shelf-kit";
 
 function get<T extends HTMLElement = HTMLElement>(id: string): T {
   const el = document.getElementById(id);
@@ -46,7 +49,7 @@ let sourceAttempt = 0,
   scanURL = "",
   enlarged = false;
 get("app").innerHTML = `<a class="skip" href="#pieces">Skip to the solid</a>
-<header><a class="wordmark" href="./">SEKED<span>Moscow / 14</span></a><nav aria-label="Main"><a href="./">Pyramid slopes</a><a href="#pieces">Separate the solid</a><a href="#calculation">Read the calculation</a><a href="#sources">Printed evidence</a></nav></header>
+<header><a class="wordmark" href="./">SEKED<span>Moscow / 14</span></a><nav aria-label="Main"><a href="./">Pyramid slopes</a><a href="#pieces">Separate the solid</a><a href="#calculation">Read the calculation</a><a href="#sources">Printed evidence</a></nav><div class="header-tools"><div id="kit-mark"></div><div id="kit-settings"></div></div></header>
 <main class="f-main"><section class="f-intro"><div><p class="eyebrow">Egyptian geometry / a solid you can take apart</p><h1>A pyramid<br>without its point.</h1></div><div class="f-intro-copy"><p>Four below. Two above. Six high.<br>The calculation on the papyrus ends at <strong>56</strong>.</p><p>Separate nine pieces to see why that volume is exact. Then read the recorded operations and the original printed evidence.</p><p class="caption">Moscow mathematical papyrus, problem 14.<br>The dissection is a modern explanation.</p></div></section>
 <p id="message" class="f-message" role="status"></p>
 <section id="pieces" aria-labelledby="pieces-title"><div class="section-heading"><p class="eyebrow">01 / The modern dissection</p><a href="#calculation">The recorded example stays 4, 2, 6</a></div>
@@ -75,7 +78,8 @@ get("app").innerHTML = `<a class="skip" href="#pieces">Skip to the solid</a>
 </section>
 <section id="keep" aria-labelledby="keep-title"><div class="section-heading"><p class="eyebrow">04 / Keep the experiment</p></div><h2 id="keep-title">A reading you can take away.</h2><p>The illustrated HTML includes your settings, assembled and separated solids, exact quantities, all six reading steps, all three verified source pages, fonts and licenses. Open it independently and use your browser’s Print command for a PDF.</p><div class="f-downloads"><button id="save-reading" type="button">Save illustrated reading / HTML</button><button id="save-svg" type="button">Save solid / SVG</button><button id="save-csv" type="button">Save exact quantities / CSV</button><button id="save-json" type="button">Save editable settings / JSON</button><button id="share" type="button">Copy link</button></div><div class="f-reopen"><label for="open-settings">Reopen a drawing / JSON</label><input type="file" id="open-settings" accept=".json,application/json" /></div><p id="export-status" role="status"></p><label id="share-label" for="share-link" hidden>Link to these settings</label><input id="share-link" type="text" readonly hidden />
 </section><section class="f-limits"><h2>An explanation has inputs.</h2><p>${modelBoundary}</p><p>The one-third pyramid-volume theorem is an explicit premise. Lengths are exact fractions; projected coordinates are rounded. This lesson uses a preliminary 1917 edition, not a new critical edition or a new translation of the Egyptian. It does not assign a modern length to an ancient unit.</p><a href="./">Return to the Rhind papyrus’s slope calculations</a></section>
-</main><footer><span>Seked · <a href="https://github.com/antonsoo/seked">Source & licenses</a></span><span id="offline" role="status">Preparing the offline reading…</span></footer>`;
+</main><footer><div id="kit-more"></div><p id="offline" role="status">Preparing the offline reading…</p><div id="kit-footer"></div></footer>`;
+mountKit();
 
 function status(text: string) {
   get("export-status").textContent = text;

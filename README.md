@@ -108,6 +108,16 @@ The experiment row reports the **face** quantities even when the displayed
 section crosses a corner; the label states that distinction. Its corner
 inclination involves a square root and is displayed as a rounded modern angle.
 
+## Settings
+
+Both pages have a Settings button. It changes the theme (System, Light, or a dark "papyrus by
+lamplight"), the text size, the size of diagram labels, whether the transliterations and the
+English glosses of the word list are shown (hide the English to test yourself), and motion.
+Choices are kept in this browser only and apply before the page is drawn; saved readings, SVG
+and PDF keep their light colours. Settings and the shelf links come from the workshop kit
+shared by the Officina workshops, vendored in `src/kit/` under its own MIT licence
+(`src/kit/LICENSE`); `npm run kit:check` fails if that copy is edited by hand.
+
 ## Run locally
 
 Node.js 24 or newer. No runtime dependencies or external services.

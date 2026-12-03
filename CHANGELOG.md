@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Settings on both pages (the shared workshop kit): Light, Dark ("papyrus by lamplight") or
+  System theme, text size, diagram label size, transliterations and English glosses shown
+  or hidden, and reduced motion. Choices are kept in this browser and apply before the
+  first paint. Drawings follow the theme on the page; saved files keep their colours.
+- Link to Officina and to three related workshops, with one shared footer.
+
 ## 2026-10-25
 
 - A square-frustum companion for Moscow papyrus 14: nine-piece dissection,

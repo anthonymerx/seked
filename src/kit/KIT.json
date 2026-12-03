@@ -1,0 +1,21 @@
+{
+  "note": "Written by .tools/kit_sync.py from showcases/workshop-kit. Do not edit; npm run kit:check verifies it.",
+  "version": "0.1.0",
+  "commit": "2d9e9e8",
+  "workshop": "seked",
+  "files": {
+    "LICENSE": "f4cec46403514e2601f3b917ad36bfc8cd9a6d97359ac2f9bb554d2062a251eb",
+    "boot.ts": "7f5a4b43d8cbe87de953e70b5a37f42fff41fb2597b78581ac926173a5317350",
+    "dom.ts": "73fb31aa13da2c323e7496d2c65fc59704ae632120eaadd6a82e5381a02645bd",
+    "index.ts": "5fe62d4d17d4c618458671503672e51bc8d06e8f88461d7cebb64cbdf5adadd6",
+    "kit-browser-check.mjs": "e66e3a3d87a9d0cdaf10d94eeec876bb607b4363b4ed1612affb3e37d14270ab",
+    "kit-check.mjs": "1630fdc6944191773bd3315659e431d158befee0243340950985140aebcc0023",
+    "kit.css": "0e069f416e11e9f9f25ac69b398c5fcbafd385097f976a75c7d0277d3b98f7e7",
+    "panel.ts": "faa172357cb53d1e5744ad2c6841e100223584bb3b95a0fdf9fe59687a2ab53b",
+    "settings.ts": "cce46623fe20c4940beb1f94900364045875d07ba1a599d92239947b2472ba20",
+    "shelf.json": "bbe4fa0b437bd6553aa79746d0fde8eadb1668022ebc4b6c1c32d3f43ed8b1d9",
+    "shelf.ts": "5a5fa89998c6c37be45726e4fe2c3c34edfe954c4aa8f72fe49db07d8ddcf455",
+    "tokens.css": "56e32ae49b3b669b2eb01f7cd39a94c644f9636f2c8c0ecc225ec37bcb5156fa",
+    "vite.ts": "d897a2a1578430ca768caceb33b4d738ee0c77ef01763e47a50804d1ed0ba0a1"
+  }
+}

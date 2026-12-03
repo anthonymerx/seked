@@ -16,18 +16,18 @@
 .f-intro-copy {
   padding-top: 29px;
   max-width: 440px;
-  font-size: 19px;
+  font-size: calc(19px * var(--kit-text-scale));
 }
 .f-intro-copy .caption {
   margin-top: 20px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .f-main .section-heading {
   align-items: baseline;
 }
 .f-main .section-heading a,
 .f-main .section-heading > p:last-child:not(.eyebrow) {
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
 }
 .f-lab-heading {
   display: grid;
@@ -48,12 +48,12 @@
 }
 .f-dimensions label {
   display: block;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   margin-bottom: 5px;
 }
 .f-dimensions input {
   width: 100%;
-  background: #fcfaf4;
+  background: var(--f-field);
 }
 .f-dimensions button {
   background: var(--ink);
@@ -79,7 +79,7 @@
 .f-presets button {
   border: none;
   border-right: 1px solid var(--line);
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   padding: 10px 16px;
 }
 .f-presets button:first-child {
@@ -89,7 +89,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   border: 1px solid var(--line);
-  background: #fcfaf4;
+  background: var(--f-field);
 }
 .f-plate {
   display: flex;
@@ -100,7 +100,7 @@
   flex: 1;
   display: grid;
   place-items: center;
-  background: #efeee5;
+  background: var(--f-plate);
 }
 .f-main svg {
   display: block;
@@ -109,7 +109,7 @@
 }
 .f-plate-note {
   padding: 0 24px 12px;
-  background: #efeee5;
+  background: var(--f-plate);
   min-height: 56px;
 }
 .f-control-column {
@@ -131,15 +131,15 @@
   justify-content: space-between;
   align-items: baseline;
   gap: 10px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .f-spread label {
-  font-size: 18px;
+  font-size: calc(18px * var(--kit-text-scale));
   font-weight: 600;
 }
 .f-main output {
   font-weight: 400;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   white-space: nowrap;
 }
 .f-spread-buttons {
@@ -159,7 +159,7 @@
   margin-bottom: 10px;
 }
 .f-part-buttons button {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   text-align: left;
   padding: 9px;
 }
@@ -168,16 +168,16 @@
   width: 11px;
   height: 11px;
   margin-right: 7px;
-  border: 1px solid #34433d;
+  border: 1px solid var(--piece-stroke);
 }
 .f-swatch.core {
-  background: #d7bd7b;
+  background: var(--piece-core);
 }
 .f-swatch.wedges {
-  background: #8ab4bf;
+  background: var(--piece-wedges);
 }
 .f-swatch.corners {
-  background: #c98573;
+  background: var(--piece-corners);
 }
 .f-view-controls {
   display: grid;
@@ -189,7 +189,7 @@
 .f-main table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   line-height: 1.4;
   table-layout: fixed;
   overflow-wrap: anywhere;
@@ -206,7 +206,7 @@
 .volume-table caption {
   text-align: left;
   margin: 22px 0 5px;
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
   color: var(--muted);
 }
 .volume-table th {
@@ -226,7 +226,7 @@
 }
 .volume-table tfoot {
   font-weight: 600;
-  font-size: 20px;
+  font-size: calc(20px * var(--kit-text-scale));
 }
 .volume-table tfoot th,
 .volume-table tfoot td {
@@ -237,7 +237,7 @@
   color: var(--red);
   padding-top: 14px;
   border-top: 1px solid var(--red);
-  font-size: 20px;
+  font-size: calc(20px * var(--kit-text-scale));
 }
 .f-cut-explanation {
   display: grid;
@@ -259,7 +259,7 @@
 }
 .f-estimates caption {
   text-align: left;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   margin-bottom: 5px;
 }
 .f-estimates th {
@@ -274,7 +274,7 @@
 }
 .f-main summary {
   cursor: pointer;
-  font-size: 18px;
+  font-size: calc(18px * var(--kit-text-scale));
   padding: 10px 0;
   min-height: 44px;
 }
@@ -287,7 +287,7 @@
 .f-proof .formula {
   font-family: Noto, Georgia, serif;
   color: var(--red);
-  font-size: 22px;
+  font-size: calc(22px * var(--kit-text-scale));
 }
 .proof-list li {
   padding: 7px 0;
@@ -323,7 +323,7 @@
 }
 .f-operation {
   color: var(--red);
-  font-size: 29px;
+  font-size: calc(29px * var(--kit-text-scale));
   margin: 15px 0;
 }
 .f-reading-actions {
@@ -333,7 +333,7 @@
   margin: 25px 0;
 }
 .f-reading-actions button {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .f-generalization {
   margin-top: 32px;
@@ -365,7 +365,7 @@
   margin-bottom: 16px;
 }
 .f-source-buttons button {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .f-source-figure {
   margin: 20px 0 14px;
@@ -373,7 +373,7 @@
 #source-window {
   height: 680px;
   overflow: auto;
-  background: #e5e6dc;
+  background: var(--f-source);
   border: 1px solid var(--line);
   max-width: 100%;
 }
@@ -389,7 +389,7 @@
   margin: 0;
 }
 #source-caption {
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
   margin-top: 9px;
 }
 .f-source-actions {
@@ -397,7 +397,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   margin-bottom: 20px;
 }
 .f-main #keep > p {
@@ -419,10 +419,10 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 15px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .f-reopen input {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   min-width: 0;
   background: transparent;
 }
@@ -485,11 +485,11 @@
     padding-bottom: 35px;
   }
   .f-intro-copy {
-    font-size: 17px;
+    font-size: calc(17px * var(--kit-text-scale));
     padding-top: 20px;
   }
   .f-lab-heading h2 {
-    font-size: 29px;
+    font-size: calc(29px * var(--kit-text-scale));
   }
   .f-main .section-heading {
     flex-direction: column;
@@ -499,7 +499,7 @@
     gap: 8px;
   }
   .f-dimensions label {
-    font-size: 12px;
+    font-size: calc(12px * var(--kit-text-scale));
     min-height: 35px;
   }
   .f-dimensions input {
@@ -511,7 +511,7 @@
   }
   .f-presets button {
     text-align: left;
-    font-size: 12px;
+    font-size: calc(12px * var(--kit-text-scale));
     border-bottom: 1px solid var(--line);
     padding: 10px;
   }
@@ -535,7 +535,7 @@
     padding: 12px 15px;
   }
   .f-view-controls label {
-    font-size: 12px;
+    font-size: calc(12px * var(--kit-text-scale));
     gap: 8px;
     flex-wrap: wrap;
   }
@@ -546,7 +546,7 @@
     max-width: 300px;
   }
   .f-main table {
-    font-size: 13px;
+    font-size: calc(13px * var(--kit-text-scale));
   }
   .f-reading > div:first-child {
     padding-top: 0;
@@ -563,7 +563,7 @@
     min-width: 42px;
   }
   .f-reading blockquote {
-    font-size: 20px;
+    font-size: calc(20px * var(--kit-text-scale));
   }
   .f-number-reading {
     gap: 25px;
@@ -580,4 +580,46 @@
   .f-reopen input {
     width: 100%;
   }
+}
+
+/* Frustum drawings: frustum-figure.css holds the light colours that saved files keep; on the
+   page these id-scoped rules outrank it and follow the theme and the label size. */
+#app svg text {
+  fill: var(--kit-ink);
+  font-size: calc(16px * var(--kit-label-scale));
+}
+#app svg .plate-label {
+  fill: var(--plate-label);
+  font-size: calc(11px * var(--kit-label-scale));
+}
+#app svg .plus {
+  font-size: calc(30px * var(--kit-label-scale));
+}
+#app svg :is(.piece, .section-shape, .area-lower, .area-product, .area-upper) {
+  stroke: var(--piece-stroke);
+}
+#app svg :is(.core, .area-upper) {
+  fill: var(--piece-core);
+}
+#app svg :is(.wedges, .area-product) {
+  fill: var(--piece-wedges);
+}
+#app svg .corners {
+  fill: var(--piece-corners);
+}
+#app svg :is(.section-shape, .area-lower) {
+  fill: var(--section-fill);
+}
+#app svg .cut-plane {
+  fill: var(--kit-ground);
+  stroke: var(--kit-ink);
+}
+#app svg :is(.solid-dimension, .scale-bar, .number-sign) {
+  stroke: var(--kit-ink);
+}
+#app svg .section-axis {
+  stroke: var(--axis);
+}
+#app svg .section-cut {
+  stroke: var(--red);
 }
