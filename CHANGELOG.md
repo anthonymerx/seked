@@ -7,6 +7,8 @@
   or hidden, and reduced motion. Choices are kept in this browser and apply before the
   first paint. Drawings follow the theme on the page; saved files keep their colours.
 - Link to Officina and to three related workshops, with one shared footer.
+- Take hold of the frustum: drag the drawing's background to turn the solid, drag any piece to pull
+  the nine pieces apart (mouse, pen, touch, or the two knobs by keyboard). The sliders stay in step.
 
 ## 2026-10-25
 

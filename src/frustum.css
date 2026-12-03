@@ -623,3 +623,15 @@
 #app svg .section-cut {
   stroke: var(--red);
 }
+
+/* Take hold of the solid: the background turns it, a piece pulls the pieces apart. */
+#solid-drawing {
+  cursor: grab;
+  touch-action: pan-y;
+}
+#solid-drawing .piece {
+  cursor: move;
+}
+.f-plate.kit-drag-active #solid-drawing {
+  cursor: grabbing;
+}

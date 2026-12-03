@@ -27,8 +27,9 @@ four corner pyramids: their group volumes give **24 + 24 + 8 = 56**.
 
 ![The nine pieces at a fixed drawing scale, with their exact volumes](docs/assets/frustum-desktop.png)
 
-Turn the view, isolate a group, change exact fractional dimensions, and inspect
-a horizontal cut. Averaging the end areas gives 60; using the middle square
+Drag the drawing to turn the solid and drag any piece to pull the pieces apart
+(or use the two knobs from the keyboard, or the sliders), isolate a group, change
+exact fractional dimensions, and inspect a horizontal cut. Averaging the end areas gives 60; using the middle square
 gives 54. The dissection explains why both miss 56. At equal end sides the
 wedges and corner pyramids vanish; at a zero upper side only four pyramids remain.
 

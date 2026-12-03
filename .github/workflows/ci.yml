@@ -19,6 +19,7 @@ jobs:
       - run: npm run verify:frustum
       - run: npx playwright install --with-deps chromium firefox
       - run: npm run test:kit
+      - run: npm run test:drag
       - name: Review browser readings
         run: |
           npm run preview > /tmp/seked-preview.log 2>&1 &

@@ -34,6 +34,8 @@ import {
   sourceLink,
 } from "./frustum-export";
 import sources from "./frustum-sources.json";
+import { type Draggable, draggable, toClient } from "./kit/drag";
+import { pullTrack, turnTrack } from "./kit/track";
 import { offlineStatus } from "./offline";
 import { mountKit } from "./shelf-kit";
 
@@ -143,6 +145,8 @@ function render(syncForm = false) {
       get(id).removeAttribute("aria-invalid");
   }
   get("solid-drawing").innerHTML = solidDrawing(state);
+  turnKnob?.set(state.turn);
+  pullKnob?.set(state.spread);
   get("section-drawing").innerHTML = sectionDrawing(state);
   get("volume-table").innerHTML = volumeTable(state);
   get("total-equation").textContent =
@@ -248,6 +252,65 @@ for (const [id, key] of [
   });
   get(id).addEventListener("change", () => {
     started = false;
+  });
+}
+
+// Take hold of the solid: drag the drawing's background to turn it, drag a piece to pull the
+// pieces apart. Each has a knob for the keyboard; the sliders above stay as the precise controls.
+const plate = document.querySelector<HTMLElement>(".f-plate");
+const solidSvg = () => get("solid-drawing").querySelector("svg");
+const solidCentre = () => {
+  const box = solidSvg()?.getBoundingClientRect();
+  return box ? { x: box.left + box.width / 2, y: box.top + box.height / 2 } : { x: 0, y: 0 };
+};
+/** The outermost corner of the outermost pieces, on screen: where the pull knob sits. */
+const pullAnchor = () => {
+  const svg = solidSvg();
+  if (!svg) return null;
+  const view = svg.viewBox.baseVal;
+  const mid = { x: view.x + view.width / 2, y: view.y + view.height / 2 };
+  let best: { x: number; y: number } | null = null;
+  let far = -1;
+  for (const part of [".piece.corners", ".piece.wedges", ".piece.core"]) {
+    for (const polygon of svg.querySelectorAll<SVGPolygonElement>(part)) {
+      for (const p of polygon.points) {
+        const d = Math.hypot(p.x - mid.x, p.y - mid.y);
+        if (d > far) {
+          far = d;
+          best = { x: p.x, y: p.y };
+        }
+      }
+    }
+    if (best) break;
+  }
+  return best ? toClient(svg, best) : null;
+};
+let turnKnob: Draggable | null = null;
+let pullKnob: Draggable | null = null;
+if (plate) {
+  turnKnob = draggable(plate, {
+    track: turnTrack(10, 80, 1, 0.25),
+    value: state.turn,
+    label: "Turn the solid",
+    surface: () => get("solid-drawing"),
+    accept: (target) => !target.closest(".piece"),
+    anchor: () => {
+      const box = solidSvg()?.getBoundingClientRect();
+      return box ? { x: box.left + box.width / 2, y: box.bottom - 14 } : null;
+    },
+    knobClass: "kit-knob-turn",
+    valueText: (v) => `turned ${v} degrees`,
+    onInput: (v) => update({ ...state, turn: v }, false),
+  });
+  pullKnob = draggable(plate, {
+    track: pullTrack(solidCentre, 0, 100, 1, 0.6),
+    value: state.spread,
+    label: "Separate the pieces",
+    surface: () => get("solid-drawing"),
+    accept: (target) => !!target.closest(".piece"),
+    anchor: pullAnchor,
+    valueText: (v) => `${v} of 100 apart`,
+    onInput: (v) => update({ ...state, spread: v }, false),
   });
 }
 get("assemble").addEventListener("click", () => update({ ...state, spread: 0 }));

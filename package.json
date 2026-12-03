@@ -37,7 +37,8 @@
     "verify:frustum-sources": "python3 scripts/frustum-sources.py",
     "test:frustum": "node scripts/frustum-browser.mjs",
     "kit:check": "node src/kit/kit-check.mjs",
-    "test:kit": "node src/kit/kit-browser-check.mjs index.html frustum.html"
+    "test:kit": "node src/kit/kit-browser-check.mjs index.html frustum.html",
+    "test:drag": "node scripts/solid-drag.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
