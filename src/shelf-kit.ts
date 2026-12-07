@@ -18,8 +18,8 @@ export function mountKit(): void {
   mountMoreWorkshops(slot("kit-more"), shelf);
   mountFooter(slot("kit-footer"), shelf, {
     licence: "PolyForm Noncommercial 1.0.0",
-    repository: "https://github.com/antonsoo/seked",
-    sources: "https://github.com/antonsoo/seked/blob/main/THIRD_PARTY.md",
+    repository: "https://github.com/anthonymerx/seked",
+    sources: "https://github.com/anthonymerx/seked/blob/main/THIRD_PARTY.md",
     language: "Ancient Egyptian",
   });
 }

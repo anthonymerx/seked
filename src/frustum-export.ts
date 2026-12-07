@@ -108,7 +108,7 @@ export async function frustumReading(s: FrustumState): Promise<string> {
     ),
   ]);
   const v = volumes(s),
-    url = `https://antonsoo.github.io/seked/frustum.html${frustumQuery(s)}#pieces`;
+    url = `https://anthonymerx.github.io/seked/frustum.html${frustumQuery(s)}#pieces`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A pyramid without its point · Seked</title><style>
   @font-face{font-family:Atkinson;src:url("${sans}")}@font-face{font-family:Noto;src:url("${serif}")}
   ${drawingCSS}

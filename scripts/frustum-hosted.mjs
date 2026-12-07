@@ -6,7 +6,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { chromium, firefox } from "playwright";
 
-const base = "https://antonsoo.github.io/seked/",
+const base = "https://anthonymerx.github.io/seked/",
   output = path.resolve(process.argv[2] ?? "/tmp/seked-frustum-hosted");
 await mkdir(output, { recursive: true });
 const source = JSON.parse(await readFile("src/frustum-sources.json", "utf8"));

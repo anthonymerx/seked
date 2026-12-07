@@ -4,7 +4,7 @@
 through exact fractions, proportional drawings and the printed evidence.
 
 [![PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial-242c2a)](LICENSE)
-[![Live reading](https://img.shields.io/badge/read-Seked-9b3d2f)](https://antonsoo.github.io/seked/)
+[![Live reading](https://img.shields.io/badge/read-Seked-9b3d2f)](https://anthonymerx.github.io/seked/)
 
 Problem 59 states one pair of dimensions, works with the opposite pair, and
 ends with another numerical discrepancy. A calculator that quietly corrects
@@ -14,9 +14,9 @@ original photographs and another edition's corrections.
 
 ![Problem 59: a measured section beside the source's conflicting numbers](docs/assets/reading-1440.png)
 
-[Begin with problem 56](https://antonsoo.github.io/seked/?p=56&step=0#reader) ·
-[Read the mismatch in 59](https://antonsoo.github.io/seked/?p=59&rows=3&step=3&reading=written#reader) ·
-[Follow the reciprocal in 60](https://antonsoo.github.io/seked/?p=60&rows=4&step=2#reader)
+[Begin with problem 56](https://anthonymerx.github.io/seked/?p=56&step=0#reader) ·
+[Read the mismatch in 59](https://anthonymerx.github.io/seked/?p=59&rows=3&step=3&reading=written#reader) ·
+[Follow the reciprocal in 60](https://anthonymerx.github.io/seked/?p=60&rows=4&step=2#reader)
 
 ## A pyramid without its point
 
@@ -42,7 +42,7 @@ photograph's severe tonal loss is visible and explicitly described.
 
 Save a complete illustrated reading, font-embedded SVG, exact CSV or editable
 JSON. Both rooms share the integrity-checked offline edition. Open the
-**[published dissection](https://antonsoo.github.io/seked/frustum.html#pieces)**.
+**[published dissection](https://anthonymerx.github.io/seked/frustum.html#pieces)**.
 Its [publication record](docs/frustum-publication.md) separates the fresh build,
 exact hosted files and real public browser review.
 
@@ -124,7 +124,7 @@ shared by the Officina workshops, vendored in `src/kit/` under its own MIT licen
 Node.js 24 or newer. No runtime dependencies or external services.
 
 ```sh
-git clone https://github.com/antonsoo/seked.git && cd seked
+git clone https://github.com/anthonymerx/seked.git && cd seked
 npm ci
 npm run dev
 ```
@@ -219,7 +219,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9e8a95b`](https://github.com/antonsoo/seked/tree/9e8a95b) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9e8a95b`](https://github.com/anthonymerx/seked/tree/9e8a95b) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Code and new illustrations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026.
 Historical pages and fonts: [separate notices](THIRD_PARTY.md).
