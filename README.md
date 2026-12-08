@@ -208,6 +208,7 @@ but incorrect JPEG in a separate installation. It verifies pending status,
 refusal to export the substituted source, recovery, and use without the origin.
 
 [Illustrated problem-59 reading](examples/problem-59-working.html) ·
+[Reopen these settings](https://anthonymerx.github.io/seked/?p=59&rows=3&step=3&reading=working&base=12&height=8&section=corner#reader) ·
 [Printed reading, PDF](examples/problem-59-working.pdf) ·
 [Exact CSV](examples/problem-59-working.csv)
 
