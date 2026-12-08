@@ -327,7 +327,10 @@ for (const [name, engine] of [
           mimeType: "application/json",
           buffer: Buffer.from('{"format":"seked-frustum"}'),
         });
-        assert.match(await page.locator("#export-status").textContent(), /version 1/);
+        await page
+          .locator("#export-status")
+          .filter({ hasText: /version 1/ })
+          .waitFor();
         assert.equal(await page.locator("[data-total]").getAttribute("data-total"), "56");
         for (const [selector, label] of [
           ["#save-csv", "csv"],
