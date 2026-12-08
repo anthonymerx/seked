@@ -222,5 +222,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`9e8a95b`](https://github.com/anthonymerx/seked/tree/9e8a95b) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
-Code and new illustrations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026.
+Code and new illustrations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026-2027.
 Historical pages and fonts: [separate notices](THIRD_PARTY.md).
